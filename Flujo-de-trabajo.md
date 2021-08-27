@@ -24,7 +24,7 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 ### Flujo
 ---
 
-![](./../../../assets/images/gitflow.jpg)
+![](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo07/blob/main/gitflow.jpg)
   
 ### Acuerdos
 ---
