@@ -1,0 +1,1 @@
+##Formato de Arquitectura del proyecto
