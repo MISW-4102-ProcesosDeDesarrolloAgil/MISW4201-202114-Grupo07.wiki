@@ -8,6 +8,7 @@ La documentación de la estrategia de arquitectura es fundamental para un proyec
 La presente guía tiene como propósito dar las directrices necesarias para la construcción del documento de arquitectura durante el desarrollo del proyecto del curso. Para esto se les proporcionará el documento de arquitectura de referencia de la aplicación, el cual tendrán que evolucionar teniendo en cuenta los nuevos requerimientos y estructura sugerida a continuación.
 
 ### Información del equipo de desarrollo
+![](recursos/miembros_equipo.png)
 
 ### Contexto del problema
 El propósito de esta herramienta es ofrecer a los melómanos, coleccionistas y personas con grandes volúmenes de música recolectada, la posibilidad de almacenar en línea la información de su colección musical, y tener un espacio para buscar y ubicar las canciones y álbumes que quiere escuchar de su colección de manera más fácil.
@@ -15,6 +16,7 @@ En el diseño se propone una solución para hacer la experiencia de usuario mejo
 
 ### Requerimientos
 #### Sprint Backlog
+![](recursos/sprint_backlog.png)
 #### Product Backlog
 [Backlog del proyecto en Jira](https://procesos-agiles-test.atlassian.net/jira/software/projects/DMAG/boards/4/backlog)
 
@@ -26,11 +28,11 @@ En el diseño se propone una solución para hacer la experiencia de usuario mejo
 #### Vista de despliegue
 
 ### Control de cambios
+
 En el control de cambios, se hace el seguimiento de los cambios solicitados por el dueño de producto, con la finalidad de evidenciar las decisiones que implican cambios en la arquitectura de la aplicación.
 
 #### Formato
-
-
+![](recursos/formato_control_cambios.png)
 
 
 [Documento de Arquitectura](https://docs.google.com/document/d/14-VV0svfAAMhu5CiVgpQOn5VRfT-wPDv/edit)
