@@ -12,6 +12,7 @@ La presente guía tiene como propósito dar las directrices necesarias para la c
 
 ### Contexto del problema
 El propósito de esta herramienta es ofrecer a los melómanos, coleccionistas y personas con grandes volúmenes de música recolectada, la posibilidad de almacenar en línea la información de su colección musical, y tener un espacio para buscar y ubicar las canciones y álbumes que quiere escuchar de su colección de manera más fácil.
+
 En el diseño se propone una solución para hacer la experiencia de usuario mejor y facilitar la interacción entre los usuarios registrados. El usuario registrado en la aplicación podrá compartir álbumes y/o canciones, agregar comentarios sobre los mismos y agregar a favoritos según sea sus preferencias.
 
 ### Requerimientos
