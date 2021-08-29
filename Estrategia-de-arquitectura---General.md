@@ -25,6 +25,7 @@ En el diseño se propone una solución para hacer la experiencia de usuario mejo
 ### Estrategia de Arquitectura
 #### Vista de Contexto
 #### Vista Funcional
+![](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo07/blob/main/recursos/diagrama_componente-conector.png)
 #### Vista de información
 #### Vista de despliegue
 
