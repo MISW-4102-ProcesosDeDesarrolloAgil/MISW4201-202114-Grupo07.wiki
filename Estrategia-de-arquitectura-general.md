@@ -30,6 +30,7 @@ En el diseño se propone una solución para hacer la experiencia de usuario mejo
 #### Vista de información
 ![](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo07/blob/main/recursos/class-diagram.jpeg)
 #### Vista de despliegue
+![diagrama-despliegue](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo07/blob/main/recursos/Diagrama%20de%20despliegue.png)
 
 ### Control de cambios
 En el control de cambios, se hace el seguimiento de los cambios solicitados por el dueño de producto, con la finalidad de evidenciar las decisiones que implican cambios en la arquitectura de la aplicación.
