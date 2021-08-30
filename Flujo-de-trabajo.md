@@ -31,10 +31,6 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir acciones como creación y clonación de repositorios, actualizaciones e integraciones (mezclas).
 
 |Acción   |Quién   |Cuándo   |Dónde   |
-|---|---|---|---|
-|Column 1                                                                                                        |Column 2       |Column 3                                                  |Column 4              |
-|----------------------------------------------------------------------------------------------------------------|---------------|----------------------------------------------------------|----------------------|
-|Acción                                                                                                          |Quién          |Cuándo                                                    |Dónde                 |
 |Hacer fork del proyecto                                                                                         |Desarrolladores|Al inicio del proyecto                                    |Github                |
 |El nombre de los feature branch <Codigo de la HU>-<Nombre de la HU>                                             |Desarrolladores|Al crear un feature branch                                |Repositorio localmente|
 |Los pull request deben ser revisados, aprobados y mergeados por otro desarrollador                              |Desarrolladores|Al solicitar merge del feature branch al branch de develop|Github                |
