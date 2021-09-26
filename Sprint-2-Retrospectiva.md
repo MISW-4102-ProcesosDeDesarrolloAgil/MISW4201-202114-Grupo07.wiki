@@ -1,11 +1,6 @@
 **Sprint 2. Retrospectiva**
+![Retrospectiva 2](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo07/blob/main/recursos/Screen%20Shot%202021-09-26%20at%206.08.06%20PM.png)
 
-Realizar la retrospectiva del sprint utilizando la plantilla en este enlace y las instrucciones para uso del tablero en miro.
-Consignar el resultado en una presentación que contenga:
-Imagen del resultado obtenido.
-Datos del sprint.
-HU teminadas y no terminadas.
-Datos de tiempos estimados vs ejecutados por historia.
-Burndown chart.
-Lecciones aprendidas.
-Cargar los resultados obtenidos en la wiki del equipo.
+
+[Retrospectiva Sprint 2](https://miro.com/app/board/o9J_lu42voY=/)
+
