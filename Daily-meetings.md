@@ -17,3 +17,9 @@
 
 ### Sabado 18 de Septiembre
 [Sesión 6](https://drive.google.com/file/d/1E1Vb68LXBju1RkwHGdLagMTPGv-i1hp1/view?usp=sharing)
+
+### Jueves 22 de Septiembre
+[Sesión 7](https://drive.google.com/file/d/1HNUzD16X5L7Fpk1EcLLTtDrSw6e84PzK/view?usp=sharing)
+
+### Sabado 25 de Septiembre
+[Sesión 8](https://drive.google.com/file/d/1-J0lgZD-yKBSjRAo9ElocT6lRvrOcDDA/view?usp=sharing)
